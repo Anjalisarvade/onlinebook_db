@@ -1,122 +1,96 @@
-# 📚 Online Bookstore Data Analysis Project
+# 📚 Online Bookstore SQL Analysis Project
 
 ## 1. Project Overview
-
-The Online Bookstore Data Analysis Project is a SQL-based project designed to analyze bookstore data. It focuses on books, customers, and orders to generate meaningful business insights using SQL queries.
+The Online Bookstore SQL Analysis Project is designed to analyse bookstore data using MySQL. It helps retrieve and analyse information about books, customers, orders, sales, and stock availability.
 
 ## 2. Project Objective
-
-- Analyze book sales and customer purchasing behavior.
-- Calculate total revenue from book orders.
-- Identify the most frequently ordered books.
-- Analyze book stock availability.
-- Find the top-spending customers.
-- Understand genre-wise book sales performance.
+- Analyse book sales and customer information.
+- Identify popular and expensive books.
+- Calculate total revenue.
+- Analyse book genres and authors.
+- Track available and remaining stock.
+- Understand customer purchasing behaviour.
 
 ## 3. Tools and Technologies
-
 - **Database:** MySQL
 - **Language:** SQL
-- **IDE:** MySQL Workbench
-- **Platform:** GitHub
+- **Database Management Tool:** MySQL Workbench
 
-## 4. Database Tables
+## 4. Database Details
+**Database Name:** `onlinebookstroe_db`
 
-The project uses three main tables:
+The database contains information about books, customers, and orders.
 
-**1. Books**
+## 5. Database Tables
 
-- Book_ID
-- Title
-- Author
-- Genre
-- Published_Year
-- Price
-- Stock
+| Table Name | Description |
+|---|---|
+| Books | Stores book details, genre, author, price and stock |
+| Customers | Stores customer name, country and city |
+| Orders | Stores order date, quantity and total amount |
 
-**2. Customers**
-
-- Customer_ID
-- Name
-- Country
-- City
-
-**3. Orders**
-
-- Order_ID
-- Customer_ID
-- Book_ID
-- Order_Date
-- Quantity
-- Total_Amount
-
-## 5. SQL Concepts Used
-
+## 6. SQL Concepts Used
+- CREATE DATABASE
+- USE
 - SELECT
 - WHERE
-- DISTINCT
 - ORDER BY
 - GROUP BY
 - HAVING
-- INNER JOIN
-- Aggregate Functions (SUM, AVG, COUNT, MAX)
-- Subqueries
+- JOIN
+- DISTINCT
+- SUM()
+- AVG()
+- MAX()
+- COUNT()
 - LIMIT
-- ROUND
-- Column Aliases
+- Subqueries
 
-## 6. Key Analysis Areas
+## 7. Key Analysis Areas
+1. Fiction genre book analysis.
+2. Books published after 1950.
+3. Customers from Canada.
+4. Order date analysis.
+5. Total available book stock.
+6. Most expensive books.
+7. Customer order quantity analysis.
+8. Orders exceeding $20.
+9. Different book genres.
+10. Lowest stock availability.
+11. Total sales revenue.
+12. Genre-wise book sales.
+13. Average Fantasy book price.
+14. Customers with multiple orders.
+15. Most frequently ordered book.
+16. Top 3 expensive Fantasy books.
+17. Author-wise book sales.
+18. Customer city and spending analysis.
+19. Highest spending customer.
+20. Remaining stock calculation.
 
-The project includes 20 SQL analysis queries covering:
-
-1. Retrieve books by genre.
-2. Find books published after 1950.
-3. Identify customers from Canada.
-4. Analyze orders placed in November 2023.
-5. Calculate total book stock.
-6. Find the most expensive book.
-7. Identify customers who ordered more than one book.
-8. Find orders exceeding $20.
-9. Display distinct book genres.
-10. Find books with the lowest stock.
-11. Calculate total revenue.
-12. Analyze genre-wise book sales.
-13. Calculate average Fantasy book prices.
-14. Find customers with at least two orders.
-15. Identify the most frequently ordered book.
-16. Find the top three expensive Fantasy books.
-17. Analyze book quantities by author.
-18. Identify cities of customers with orders exceeding $30.
-19. Find the highest-spending customer.
-20. Calculate remaining book stock.
-
-## 7. Repository Structure
+## 8. Repository Structure
 
 
-Mini Project_ Online Bookstore Sales Analysis with sql
+Mini Project_Online Bookstore Sales Analysis With Sql 
 │
 ├── onlinebookstore_db.sql
 │
 └── README.md
 ```
 
-## 8. Project Outcome
-
-This project demonstrates how SQL can be used to analyze bookstore data and generate useful insights about sales, revenue, customers, and inventory management.
-
 ## 9. About the Developer
 
-**Developer Name:** Anjali Sarvade
+**Name:** Anjali Saravade
 
-**Email ID : sarvadeanjali7@gamil.com
+**Email ID:** sarvadeanjali7@gmail.com
 
-**Project:** Online Bookstore Data Analysis
+## 10. Thank You
 
-**Skills:** SQL, MySQL, Database Management, Data Analysis
 
-**Purpose:** To develop practical SQL skills and understand real-world business data analysis.
 
----
 
-**Thank You!**
 
+
+
+
+This project helped me improve my practical SQL knowledge and database analysis skills.
