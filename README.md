@@ -76,7 +76,7 @@ Mini Project_Online Bookstore Sales Analysis With Sql
 ├── onlinebookstore_db.sql
 │
 └── README.md
-```
+
 
 ## 9. About the Developer
 
@@ -86,11 +86,3 @@ Mini Project_Online Bookstore Sales Analysis With Sql
 
 ## 10. Thank You
 
-
-
-
-
-
-
-
-This project helped me improve my practical SQL knowledge and database analysis skills.
