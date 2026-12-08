@@ -84,5 +84,5 @@ Mini Project_Online Bookstore Sales Analysis With Sql
 
 **Email ID:** sarvadeanjali7@gmail.com
 
-## 10. Thank You
+ Thank You
 
